@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>bb.moveobjects &middot; Sims 4 Building Tools</title>
-<meta name="description" content="Free Sims 4 building tools by dhahna: a Gallery Tag Builder, a House Style Finder covering 50 US architectural styles, and a Small Business &amp; Getaway Activity Finder. No CC, no login, nothing you type leaves your browser.">
+<meta name="description" content="Free Sims 4 building tools by dhahna: a Gallery Tag Builder, a House Style Finder covering 50 US architectural styles, a Small Business &amp; Getaway Activity Finder, and a Pack Timeline. No CC, no login, nothing you type leaves your browser.">
 <style>
 /* Fonts, SIL Open Font License 1.1 — Momo Signature (The MoMo Signature Project
    Authors), Walter Turncoat (Kimberly Geswein). Same faces as the Tag Builder. */
@@ -245,7 +245,7 @@ header.hero h1 .caret{
 .shelf-note{font-size:12px;color:var(--ink-soft);margin:0 0 16px}
 .shelf{
   position:relative;display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(210px,272px));gap:26px;justify-content:center;
+  grid-template-columns:repeat(4,minmax(0,272px));gap:26px;justify-content:center;
   padding:22px 22px 30px;
   background:#ccdcea;border:2px solid #2b2537;border-radius:6px;
   box-shadow:var(--shadow);
@@ -256,7 +256,8 @@ header.hero h1 .caret{
   background:repeating-linear-gradient(to right,#9db2c6 0 9px,#aec1d3 9px 18px);
   border:2px solid #2b2537;border-radius:3px;
 }
-@media (max-width:620px){.shelf{padding:16px 14px 24px;gap:16px}}
+@media (max-width:1000px){.shelf{grid-template-columns:repeat(2,minmax(0,272px))}}
+@media (max-width:620px){.shelf{grid-template-columns:minmax(0,272px);padding:16px 14px 24px;gap:16px}}
 
 
 /* ---- type: Walter Turncoat everywhere except titles ---- */
@@ -445,6 +446,7 @@ footer .ea{color:var(--pale-dim);font-size:10.5px}
   <a class="tool" href="https://bb.moveobjects.com/sims4-house-style-finder.html" style="--navpen:#6a3fc0;--navbg:#e4d7ff">House Style Finder</a>
   <a class="tool" href="https://bb.moveobjects.com/sims-business-activity-finder.html" style="--navpen:#0d7666;--navbg:#c8f2ea">Activity Finder</a>
   <a class="tool" href="https://bb.moveobjects.com/sims-tag-builder-public.html" style="--navpen:#b22b6f;--navbg:#ffd3e6">Gallery Tag Builder</a>
+  <a class="tool" href="https://bb.moveobjects.com/sims-pack-timeline.html" style="--navpen:#156ba1;--navbg:#cfe9ff">Pack Timeline</a>
   <a class="tool contact" href="mailto:bb@moveobjects.com" title="Email bb@moveobjects.com">Contact</a>
   <a class="tool contact discord" href="https://discord.gg/456GJhzNUU" target="_blank" rel="noopener" title="Join the bb.moveobjects Discord: beta testers, bug reports, feature ideas">Discord</a>
 </nav>
@@ -485,7 +487,7 @@ footer .ea{color:var(--pale-dim);font-size:10.5px}
 
 <section class="shelfwrap">
   <h2 class="shelf-h">The Shelf</h2>
-  <p class="shelf-note">Three books so far. Pull one down.</p>
+  <p class="shelf-note">Four books so far. Pull one down.</p>
   <div class="shelf">
   <div class="slot">
   <a class="book" href="sims4-house-style-finder.html" style="--accent:#e4d7ff;--pen:#6a3fc0;--tilt:-1.4deg">
@@ -525,6 +527,19 @@ footer .ea{color:var(--pale-dim);font-size:10.5px}
     <svg class="sticker" viewBox="0 0 100 100" role="img" aria-label="219 features"><circle cx="50" cy="50" r="46" class="sfill"/><text x="50" y="46" text-anchor="middle" textLength="58" lengthAdjust="spacingAndGlyphs" class="s1">219</text><text x="50" y="68" text-anchor="middle" textLength="64" lengthAdjust="spacingAndGlyphs" class="s2">features</text></svg>
   </a>
   <p class="caption"><span class="lead">Posting</span><br>Tick what you built and it writes your gallery description and hashtags, picks a title inside the 25-character limit, and plans your posts so a split build doesn&rsquo;t land on top of itself.</p>
+</div>
+  <div class="slot">
+  <a class="book" href="sims-pack-timeline.html" style="--accent:#cfe9ff;--pen:#156ba1;--tilt:1.2deg">
+      <span class="edge" aria-hidden="true"></span>
+    <span class="spine" aria-hidden="true"></span>
+    <span class="plate">
+      <span class="printed">Composition Book</span>
+      <span class="bt">Pack Timeline</span>
+      <span class="bs">Every pack in release order</span>
+    </span>
+    <svg class="sticker" viewBox="0 0 100 100" role="img" aria-label="119 packs"><circle cx="50" cy="50" r="46" class="sfill"/><text x="50" y="46" text-anchor="middle" textLength="58" lengthAdjust="spacingAndGlyphs" class="s1">119</text><text x="50" y="68" text-anchor="middle" textLength="64" lengthAdjust="spacingAndGlyphs" class="s2">packs</text></svg>
+  </a>
+  <p class="caption"><span class="lead">Reference &middot; Packs</span><br>The base game and the 119 official packs since, in release order and color-coded by type. Show only expansions, game packs, stuff packs or kits, and hide the kits that are fashion only.</p>
 </div>
   </div>
 </section>
