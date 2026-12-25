@@ -27,6 +27,7 @@ index.html                          bookcase home page (live)
 sims-tag-builder-public.html        Gallery Tag Builder
 sims4-house-style-finder.html       House Style Finder
 sims-business-activity-finder.html  Small Business & Getaway Activity Finder
+sims-pack-timeline.html             Pack Timeline
 docs/design-system.md
 docs/roadmap.md
 AUDIT.md                            consistency / mobile / content audit (Oct 2026)
@@ -60,6 +61,10 @@ Files sit at the root because that's how the live site is laid out: the pages li
 - Which activities are available as Club Activity, Small Business Customer/Employee, or Getaway activity, by pack. Built around Businesses & Hobbies.
 - Reference source: konanhurry's activity master spreadsheet (from the *Club & Business Activity Expanded* mod). Credit konanhurry wherever that data is used.
 
+### Pack Timeline
+- Every official pack in release order (added Dec 2026). New packs go in the `D` data block at the top of the script: `code|name|date|flag`, where `c` = fashion only and `m` = build and fashion. When adding one, also update the count on the home page book and the "through December 2026" text.
+- Fashion Only labels come from kit descriptions and are not checked in game. Kit colors were picked, not matched to the game; visitors can change them.
+
 ## Gallery knowledge worth building into tools and guides
 
 These are Dana's working methods. Label them as one builder's methods.
@@ -76,7 +81,7 @@ These are Dana's working methods. Label them as one builder's methods.
 
 - Hosted on SiteGround (static HTML at `bb.moveobjects.com`; WordPress is also installed there). `moveobjects.com` redirects to it.
 - SiteGround's file manager extracts a zip into a folder named after the zip. That caused a 403 once. Upload files, or extract and then move them.
-- **Search indexing is on (Oct 11 2026):** `robots.txt` allows everything and points at `sitemap.xml`, which lists the four public pages only. Unlisted pages stay out of the sitemap and carry `noindex`. Search Console is verified by a DNS TXT record at SiteGround (Dana's login).
+- **Search indexing is on (Oct 11 2026):** `robots.txt` allows everything and points at `sitemap.xml`, which lists the five public pages only. Unlisted pages stay out of the sitemap and carry `noindex`. Search Console is verified by a DNS TXT record at SiteGround (Dana's login).
 - **Auto-deploy is live (Oct 10 2026):** pushing HTML changes to `main` uploads them to SiteGround via GitHub Actions and verifies each page came back matching (`docs/deploy.md`). The SSH key, passphrase, host, user and path live only in the repo's GitHub secrets; never in a file here. The workflow deletes nothing on the server, so WordPress and any extra files in `public_html` stay as they are.
 - Possible future: GitHub Pages as a mirror or deploy source. Ask before changing where the live site comes from.
 

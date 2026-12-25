@@ -51,11 +51,12 @@ Momo Signature, Walter Turncoat, Yusei Magic, Playwrite US Trad, Architects Daug
 
 ## Home page
 
-The **bookcase** treatment (`index.html`) is the live one: three composition books on a shelf, one per tool, labelled by category:
+The **bookcase** treatment (`index.html`) is the live one: four composition books on a shelf, one per tool, labelled by category:
 
 - Inspiration · Residential → House Style Finder
 - Inspiration · Commercial → Small Business & Getaway Activity Finder
 - Posting → Gallery Tag Builder
+- Reference · Packs → Pack Timeline
 
 Stat stickers are SVG circles so the text always fills them at any size. Don't make the shelf near-black, because the black cloth spines then read as VHS cassettes. A **locker** variant was built and not chosen. It isn't in this repo because its copy included first-person text that Dana didn't write.
 
